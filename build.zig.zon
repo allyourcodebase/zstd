@@ -1,11 +1,11 @@
 .{
     .name = .zstd,
-    .version = "1.5.7-2",
+    .version = "1.6.0",
     .minimum_zig_version = "0.14.0",
     .dependencies = .{
         .zstd = .{
-            .url = "git+https://github.com/facebook/zstd.git?ref=v1.5.7#f8745da6ff1ad1e7bab384bd1f9d742439278e99",
-            .hash = "N-V-__8AAGxifwAAGwXwvsnl_aOXFGLZTeYCu0WBhuEXr96u",
+            .url = "git+https://github.com/facebook/zstd.git?ref=v1.6.0#916e8e70b33317d469a41ee837e47317807815c8",
+            .hash = "N-V-__8AAETehwBzxnKWxm1XxFPbOj2wXBSgIhhZEYaZBF9n",
         },
     },
     .paths = .{
